@@ -38,4 +38,4 @@ Test a specific gate and rule set with controlled faults and report what was cau
 
 ## Reference
 
-[The Saboteur](../../Giblets_Legacy/the-saboteur/README.md) describes the existing fault-injection approach.
+The legacy Saboteur documentation (`Giblets_Legacy/the-saboteur/README.md`, not published with this repo) describes the existing fault-injection approach.

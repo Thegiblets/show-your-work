@@ -40,4 +40,4 @@ Present the applicable evidence to a named human and record their decision befor
 
 ## Reference
 
-[HAL specification](../../Giblets_Legacy/hal-layer/SPEC.md) describes the existing ladder and signed-seal contract.
+The legacy HAL specification (`Giblets_Legacy/hal-layer/SPEC.md`, not published with this repo) describes the existing ladder and signed-seal contract.

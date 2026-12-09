@@ -37,4 +37,4 @@ Apply the declared rules for a use to untrusted AI output and provide evidence o
 
 ## Reference
 
-[Keystone Gate consumer documentation](../../Giblets_Legacy/keystone_gate/README.md) describes the existing consumer and its limitations; historical aspirations are not current implementation claims.
+The legacy Keystone Gate consumer documentation (`Giblets_Legacy/keystone_gate/README.md`, not published with this repo) describes the existing consumer and its limitations; historical aspirations are not current implementation claims.

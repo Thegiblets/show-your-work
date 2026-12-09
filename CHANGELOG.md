@@ -338,3 +338,14 @@ Follows up v1.1.7's Bad entry (SYW-IR-0003 awaiting sign-off), which stays as wr
 
 ### Ugly
 - One person holds every role and the key is not tied to a verified identity; separation is still `none`.
+
+## v1.1.11 (draft), 2026-12-09: broken legacy links
+
+### Good
+- Fixed the three links in `tools/HAL_MVP_REQUIREMENTS.md`, `tools/KEYSTONE_MVP_REQUIREMENTS.md` and `tools/SABOTEUR_MVP_REQUIREMENTS.md` that pointed outside the repo to `../../Giblets_Legacy/`. They now name the legacy source as plain text. `tools/check.py` passes all checks again.
+
+### Bad
+- The legacy HAL, Keystone Gate and Saboteur documents aren't in this repo or on GitHub, so readers can't follow those references.
+
+### Ugly
+- The repo moved to `Repos/show-your-work` without `Giblets_Legacy` beside it, which is what broke the links. Its git history before the move wasn't carried over either.
