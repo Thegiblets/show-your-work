@@ -349,3 +349,14 @@ Follows up v1.1.7's Bad entry (SYW-IR-0003 awaiting sign-off), which stays as wr
 
 ### Ugly
 - The repo moved to `Repos/show-your-work` without `Giblets_Legacy` beside it, which is what broke the links. Its git history before the move wasn't carried over either.
+
+## v1.1.12 (draft), 2026-12-09: new repo address
+
+### Good
+- SYW now lives at https://github.com/Thegiblets/show-your-work. [AI-PROMPT.md](AI-PROMPT.md) and the project template's [docs/SYW.md](templates/project/docs/SYW.md) point there instead of `JamesTheGiblet/SYW`.
+
+### Bad
+- The new repo's history starts at its import on 2026-12-09. Commits before that, including `cda7fb5` (v1.1.3), exist only in `JamesTheGiblet/SYW`.
+
+### Ugly
+- Projects already pinned to an older commit, such as syw-health-checker at `cda7fb5`, must keep pointing at `JamesTheGiblet/SYW`. That repo has to stay, or those pins break.

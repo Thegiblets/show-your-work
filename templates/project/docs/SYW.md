@@ -9,7 +9,7 @@ This project follows the Project Assurance Framework and applies the SYW code of
 | | |
 |---|---|
 | **SYW version** | <1.1.2> |
-| **Pinned to** | <github.com/JamesTheGiblet/SYW at commit `<hash>`> |
+| **Pinned to** | <github.com/Thegiblets/show-your-work at commit `<hash>`> |
 | **Accountable person** | <name> |
 | **Last reviewed** | <YYYY-MM-DD> |
 

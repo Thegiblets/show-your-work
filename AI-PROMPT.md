@@ -8,7 +8,7 @@ linked SYW repository.
 Help me apply Show Your Working (SYW), a code of practice for the safe use of
 AI, to this project.
 
-The authoritative practice is https://github.com/JamesTheGiblet/SYW. Read its
+The authoritative practice is https://github.com/Thegiblets/show-your-work. Read its
 README, PROJECT_ASSURANCE.md, SHOW_YOUR_WORKING.md and templates/project/ before
 making changes. Use the actual spec and its consequence-class table, not a
 summary or assumptions. If you cannot access them, stop and tell me what you
