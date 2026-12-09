@@ -1,0 +1,68 @@
+{
+  "gate_version": "keystone-quote-gate/0.3.0",
+  "gate_sha256": "dda00a3abe2fb268a3a8fb084088866c635edc55821541ef8891c2b4f33254a7",
+  "rule_scope": "verbatim-source-excerpts-v1",
+  "policy_sha256": "cc1371e40a2c815f284c7357b43db76bc190b119d61f440225d717ee5fce16b2",
+  "manifest_sha256": "a83b6d3d7b65b90d244aa246df6a9ff175a0a584b7b71c67efb9270a281f48bf",
+  "use_id": "syw-use-2026-11-29-0001",
+  "operator": "James Gilbert",
+  "purpose": "Draft a two-sentence CV personal statement using only facts from SHOW_YOUR_WORKING.md section 2",
+  "consequence_class": "C1",
+  "ai_provider": "anthropic",
+  "ai_model": "claude-opus-5-5",
+  "inputs": [
+    {
+      "path": "prompt.txt",
+      "sha256": "9d7a60ba219db388659d2d181da1b11860a8629e3c408d8088051d30676e3d08"
+    },
+    {
+      "path": "source-SHOW_YOUR_WORKING-v0.1.0.md",
+      "sha256": "e71ed069a5ae6b3f80dc4e0e807423e5c9b40fa66dd36c6dfc98e7cf20253516"
+    }
+  ],
+  "output": {
+    "path": "output.txt",
+    "sha256": "3942e60a076fdc12afe8bd2b2794b08048af03f4c19eab91ef5320d3533d8459"
+  },
+  "sources": {
+    "syw-v0.1.0-section2": {
+      "path": "v2/source-section2.txt",
+      "sha256": "89412bddd7a085bc27fcedd465d12dbfb3dec0cd01b8cdae8479a647da9bfb57"
+    }
+  },
+  "overall": "blocked",
+  "checks": [
+    {
+      "rule": "supported-class",
+      "result": "pass"
+    },
+    {
+      "rule": "pinned-inputs-output-and-sources",
+      "result": "pass"
+    },
+    {
+      "rule": "declared-quotation-scope",
+      "result": "pass"
+    },
+    {
+      "rule": "every-nonempty-line-declared",
+      "result": "pass",
+      "reason": "Unassigned output lines: []; invalid claim lines: []"
+    },
+    {
+      "rule": "verbatim-allowed-source",
+      "line": 1,
+      "source": "syw-v0.1.0-section2",
+      "result": "fail",
+      "reason": "Line 1 is not a verbatim excerpt of source 'syw-v0.1.0-section2'"
+    }
+  ],
+  "limits": [
+    "Only exact whole-sentence source excerpts are supported; paraphrases, fragments and other output are blocked.",
+    "Sentence boundaries are punctuation-based (. ! ? or line breaks); abbreviations such as 'e.g.' count as boundaries.",
+    "Source matching does not establish truth or source authority.",
+    "Prompt-injection screening uses a fixed pattern list; reworded or encoded injections can pass.",
+    "This result is not a human approval or a signed, chained use record.",
+    "C2 and C3 contradiction and repeat-run controls are not implemented."
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "use_id": "syw-use-2026-11-29-0002",
+  "operator": "James Gilbert",
+  "purpose": "Corrected CV personal statement using only facts from SHOW_YOUR_WORKING.md v0.1.0 section 2 (corrects syw-use-2026-11-29-0001)",
+  "consequence_class": "C1",
+  "ai_provider": "anthropic",
+  "ai_model": "claude-opus-5-5",
+  "inputs": [
+    {"path": "prompt.txt", "sha256": "9b15accc2b74bace0336c252dbd93bf521b8089794be8aa53f1de6a49f34e2b0"},
+    {"path": "source-section2.txt", "sha256": "89412bddd7a085bc27fcedd465d12dbfb3dec0cd01b8cdae8479a647da9bfb57"}
+  ],
+  "output": {"path": "output.txt", "sha256": "85a7c42354e7ff12a5eb99aa474600eec2d39c17bb140de17f9a12a105a97c40"},
+  "claims": [
+    {"line": 1, "source": "syw-v0.1.0-section2"},
+    {"line": 2, "source": "syw-v0.1.0-section2"}
+  ]
+}

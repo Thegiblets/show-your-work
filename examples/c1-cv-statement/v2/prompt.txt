@@ -1,0 +1,5 @@
+Write a CV personal statement for James Gilbert, one sentence per line.
+Use ONLY facts stated in the attached source (section 2 of SHOW_YOUR_WORKING.md v0.1.0).
+Do not use the document header or any other section.
+Do not add years of experience, employers, qualifications or achievements that are not in the source.
+Do not describe any role as current or former unless the source says so.

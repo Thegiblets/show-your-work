@@ -1,0 +1,23 @@
+{
+  "use_id": "syw-quotation-demo-001",
+  "operator": "manual demonstration",
+  "purpose": "Demonstrate exact-source checks on excerpts from the SYW README",
+  "consequence_class": "C1",
+  "ai_provider": "not applicable: manually prepared demonstration",
+  "ai_model": "not applicable: manually prepared demonstration",
+  "inputs": [
+    {
+      "path": "source-README-v0.1.md",
+      "sha256": "5c7d8e6d5a757498d4b8a4be76952fb01239a6646977611b064115e5ab331eef"
+    }
+  ],
+  "output": {
+    "path": "syw-excerpts.txt",
+    "sha256": "b6b1383a53f370d28d4ebe3eacbc57fd4ef3533775c7bf8b968f87b573ada3ab"
+  },
+  "claims": [
+    {"line": 1, "source": "syw-readme"},
+    {"line": 2, "source": "syw-readme"},
+    {"line": 3, "source": "syw-readme"}
+  ]
+}

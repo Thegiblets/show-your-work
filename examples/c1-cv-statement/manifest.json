@@ -1,0 +1,16 @@
+{
+  "use_id": "syw-use-2026-11-29-0001",
+  "operator": "James Gilbert",
+  "purpose": "Draft a two-sentence CV personal statement using only facts from SHOW_YOUR_WORKING.md section 2",
+  "consequence_class": "C1",
+  "ai_provider": "anthropic",
+  "ai_model": "claude-opus-5-5",
+  "inputs": [
+    {"path": "prompt.txt", "sha256": "9d7a60ba219db388659d2d181da1b11860a8629e3c408d8088051d30676e3d08"},
+    {"path": "source-SHOW_YOUR_WORKING-v0.1.0.md", "sha256": "e71ed069a5ae6b3f80dc4e0e807423e5c9b40fa66dd36c6dfc98e7cf20253516"}
+  ],
+  "output": {"path": "output.txt", "sha256": "3942e60a076fdc12afe8bd2b2794b08048af03f4c19eab91ef5320d3533d8459"},
+  "claims": [
+    {"line": 1, "source": "syw-v0.1.0-section2"}
+  ]
+}

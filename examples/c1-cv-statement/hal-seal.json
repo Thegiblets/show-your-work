@@ -1,0 +1,42 @@
+{
+  "payload": {
+    "seal_version": "syw-hal-demo/0.1.0",
+    "algorithm": "Ed25519",
+    "demo_only": true,
+    "authoriser": "demonstration only; not a verified human",
+    "separation": "none",
+    "authorisation_granted": false,
+    "decision": "return",
+    "action": "Use CV statement on CV",
+    "rationale": "Returned: gate blocked (not a verbatim excerpt); claims 5 and 7 out of declared scope; 'former' unsupported.",
+    "timestamp": "2026-11-29T12:44:19.110278+00:00",
+    "review": {
+      "use_id": "syw-use-2026-11-29-0001",
+      "operator": "James Gilbert",
+      "purpose": "Draft a two-sentence CV personal statement using only facts from SHOW_YOUR_WORKING.md section 2",
+      "consequence_class": "C1",
+      "gate_outcome": "blocked",
+      "saboteur_summary": {
+        "PASS": 13,
+        "FAIL": 0,
+        "UGLY": 0,
+        "SKIP": 5
+      },
+      "digests": {
+        "gate_result_sha256": "84ac572ad4c89c6b4d52aae6c6f0e57fdb7e34442e71cdc5849a3fa1c1cb1a44",
+        "saboteur_report_sha256": "d7d0124c09e97b3cfab0e8a24ce5453f91c9535bec537dbd2d87a16275a371c4",
+        "output_sha256": "3942e60a076fdc12afe8bd2b2794b08048af03f4c19eab91ef5320d3533d8459",
+        "policy_sha256": "cc1371e40a2c815f284c7357b43db76bc190b119d61f440225d717ee5fce16b2",
+        "gate_code_sha256": "dda00a3abe2fb268a3a8fb084088866c635edc55821541ef8891c2b4f33254a7",
+        "manifest_sha256": "a83b6d3d7b65b90d244aa246df6a9ff175a0a584b7b71c67efb9270a281f48bf"
+      }
+    },
+    "limits": [
+      "Demonstration only: the ephemeral signing key is not a verified human identity.",
+      "This seal never authorises an action and is not a signed, chained use record.",
+      "Evidence files are unsigned; their digests do not establish provenance or truth."
+    ]
+  },
+  "public_key_hex": "229d0f16a5f744e049526399516b8758e9330a14a9140f9cb5e13d9bec3a3f5c",
+  "signature_hex": "2b29467b37283134735a2492ce9dddce6307f2aa63df59726bcbc408b3d7399b02875951bd44e1636eb4b72b8e0d98621f56841aa831712cad8dccccc8242709"
+}

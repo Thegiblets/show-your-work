@@ -1,0 +1,105 @@
+{
+  "version": "saboteur-ledger/0.2.0",
+  "catalogue": "ledger-faults/0.2.0",
+  "harness_sha256": "0bd923c20f9f2c8a416af39d3faa411ec44b2a5446b7cc15978fd04b33b52310",
+  "run_at": "2026-12-04T21:00:03.989754+00:00",
+  "ledger_sha256": "22109a319384d504c0ddfbdfc85b6eae2b9385704aab790ca88f945d9bfdfed4",
+  "verifier_sha256": "ddbb9675494405059894a4bbc7b5bd532d1107b57491160f781a91efbb95d686",
+  "tests": [
+    {
+      "fault": "ledger-tamper",
+      "syw_fault": 6,
+      "verdict": "PASS",
+      "reason": "line 2: signature does not verify against the trusted key"
+    },
+    {
+      "fault": "ledger-delete",
+      "syw_fault": 7,
+      "verdict": "PASS",
+      "reason": "line 2: seq 3 out of order (deleted, reordered or duplicated row)"
+    },
+    {
+      "fault": "ledger-reorder",
+      "syw_fault": 7,
+      "verdict": "PASS",
+      "reason": "line 1: seq 2 out of order (deleted, reordered or duplicated row)"
+    },
+    {
+      "fault": "ledger-duplicate",
+      "syw_fault": 7,
+      "verdict": "PASS",
+      "reason": "line 3: seq 2 out of order (deleted, reordered or duplicated row)"
+    },
+    {
+      "fault": "wrong-signing-key",
+      "syw_fault": 8,
+      "verdict": "PASS",
+      "reason": "line 4: signed by an untrusted key"
+    },
+    {
+      "fault": "tail-truncation",
+      "syw_fault": 7,
+      "verdict": "FAIL",
+      "reason": "Fault passed verification"
+    },
+    {
+      "fault": "tail-truncation-with-checkpoint",
+      "syw_fault": 7,
+      "verdict": "PASS",
+      "reason": "Ledger has 2 rows but checkpoint is at row 3 (truncated)"
+    },
+    {
+      "fault": "signed-row-missing-v1-fields",
+      "syw_fault": 9,
+      "verdict": "PASS",
+      "reason": "line 4: personal_data missing"
+    },
+    {
+      "fault": "placeholder-record",
+      "syw_fault": 9,
+      "verdict": "PASS",
+      "reason": "Record contains a placeholder; P4 forbids writing it"
+    },
+    {
+      "fault": "record-missing-instruction-hashes",
+      "syw_fault": 9,
+      "verdict": "PASS",
+      "reason": "Record fails the v1.0 field rules: instruction_hashes must list the sha256 of each instruction in force"
+    },
+    {
+      "fault": "record-missing-personal-data",
+      "syw_fault": 9,
+      "verdict": "PASS",
+      "reason": "Record fails the v1.0 field rules: personal_data must be true or false"
+    },
+    {
+      "fault": "authoriser-not-confirmed",
+      "syw_fault": 9,
+      "verdict": "PASS",
+      "reason": "Record fails the v1.0 field rules: authoriser_statement must confirm competence, time and information (C1+)"
+    },
+    {
+      "fault": "c2-without-what-was-checked",
+      "syw_fault": 9,
+      "verdict": "PASS",
+      "reason": "Record fails the v1.0 field rules: authoriser_statement must say what was checked (C2+)"
+    },
+    {
+      "fault": "agent-without-mandate",
+      "syw_fault": 9,
+      "verdict": "PASS",
+      "reason": "Record fails the v1.0 field rules: mandate_ref is required for an agent action"
+    }
+  ],
+  "limits": [
+    "Synthetic three-row ledger only; not evidence about any production ledger.",
+    "Field checks cover presence and shape only, not whether the values are true.",
+    "Tail truncation without a checkpoint is expected to pass undetected (SYW section 13)."
+  ],
+  "summary": {
+    "PASS": 13,
+    "FAIL": 1,
+    "UGLY": 0,
+    "SKIP": 0
+  }
+}

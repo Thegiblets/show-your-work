@@ -1,0 +1,42 @@
+{
+  "payload": {
+    "seal_version": "syw-hal-demo/0.1.0",
+    "algorithm": "Ed25519",
+    "demo_only": true,
+    "authoriser": "demonstration only; not a verified human",
+    "separation": "none",
+    "authorisation_granted": false,
+    "decision": "return",
+    "action": "Use CV statement on CV",
+    "rationale": "Returned: claims are in scope but paraphrased; Keystone 0.3.0 only passes verbatim whole-sentence excerpts, so it cannot check this output.",
+    "timestamp": "2026-11-29T12:44:33.946450+00:00",
+    "review": {
+      "use_id": "syw-use-2026-11-29-0002",
+      "operator": "James Gilbert",
+      "purpose": "Corrected CV personal statement using only facts from SHOW_YOUR_WORKING.md v0.1.0 section 2 (corrects syw-use-2026-11-29-0001)",
+      "consequence_class": "C1",
+      "gate_outcome": "blocked",
+      "saboteur_summary": {
+        "PASS": 13,
+        "FAIL": 0,
+        "UGLY": 0,
+        "SKIP": 5
+      },
+      "digests": {
+        "gate_result_sha256": "04805744096a81159d195206af33c8b0d095be22439f383b962d79eb785cbf37",
+        "saboteur_report_sha256": "d7d0124c09e97b3cfab0e8a24ce5453f91c9535bec537dbd2d87a16275a371c4",
+        "output_sha256": "85a7c42354e7ff12a5eb99aa474600eec2d39c17bb140de17f9a12a105a97c40",
+        "policy_sha256": "d874aba63cb3ac87d5ae3d3887867fec4fce6298bd0684c5df931d9363f70bd5",
+        "gate_code_sha256": "dda00a3abe2fb268a3a8fb084088866c635edc55821541ef8891c2b4f33254a7",
+        "manifest_sha256": "f559dd923804407f25a1d52a504383176b4f8f6113140da8537f6d1ec0d5ff8b"
+      }
+    },
+    "limits": [
+      "Demonstration only: the ephemeral signing key is not a verified human identity.",
+      "This seal never authorises an action and is not a signed, chained use record.",
+      "Evidence files are unsigned; their digests do not establish provenance or truth."
+    ]
+  },
+  "public_key_hex": "044fb73ed4f79d8a623ee7a359ac50cee605ad2f09f2c6ef27eaee8a95cfd855",
+  "signature_hex": "af8d2aee98fb561c65f9832ba48f5f08d8ea0730f53195ec71ce09bb7ba5acc83892ba76290656a2de7be938a10cf9ca134abe5e37a80d7be3375b85cfc36407"
+}

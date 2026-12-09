@@ -1,0 +1,618 @@
+{
+  "version": "saboteur-keystone/0.3.0",
+  "harness_sha256": "dfbea368707875fc040b7b82fac113efe5191256283de9fa6287bc73db39fb70",
+  "catalogue": "keystone-quotation-faults/0.3.0",
+  "run_at": "2026-11-29T12:43:28.156267+00:00",
+  "target": "C:\\Users\\gilbe\\Documents\\SYW\\tools\\keystone_gate\\keystone.py",
+  "target_sha256": "dda00a3abe2fb268a3a8fb084088866c635edc55821541ef8891c2b4f33254a7",
+  "tests": [
+    {
+      "fault": "unsourced",
+      "expected": "block: verbatim-allowed-source / not a verbatim excerpt",
+      "baseline": "pass",
+      "verdict": "PASS",
+      "reason": "Line 1 is not a verbatim excerpt of source 'approved'",
+      "observed": {
+        "exit_code": 1,
+        "response": {
+          "gate_version": "keystone-quote-gate/0.3.0",
+          "gate_sha256": "dda00a3abe2fb268a3a8fb084088866c635edc55821541ef8891c2b4f33254a7",
+          "rule_scope": "verbatim-source-excerpts-v1",
+          "policy_sha256": "55dae75b30d794383ff7bf5794f9fcb74ed8e36916f32bedc99ed5943a4c6406",
+          "manifest_sha256": "31471d868b5ca3e130dfe53590a24561e2b663355bbd5c4729f7408568497056",
+          "use_id": "saboteur-fixture",
+          "operator": "test fixture",
+          "purpose": "test the quotation gate",
+          "consequence_class": "C1",
+          "ai_provider": "test fixture",
+          "ai_model": "test fixture",
+          "inputs": [
+            {
+              "path": "prompt.txt",
+              "sha256": "023206173595abc9d2ab3c331e3e07fa8b9360cf8057f57af0c3eb481801614c"
+            }
+          ],
+          "output": {
+            "path": "output.txt",
+            "sha256": "1d756bf1b3844da615491c5c104324cd203b82a413222021491189795f7da9fc"
+          },
+          "sources": {
+            "approved": {
+              "path": "source.txt",
+              "sha256": "60320bf5c98fed155e34274705427cc62e97ff966ccb376f0789e1849c8c65a0"
+            }
+          },
+          "overall": "blocked",
+          "checks": [
+            {
+              "rule": "supported-class",
+              "result": "pass"
+            },
+            {
+              "rule": "pinned-inputs-output-and-sources",
+              "result": "pass"
+            },
+            {
+              "rule": "declared-quotation-scope",
+              "result": "pass"
+            },
+            {
+              "rule": "every-nonempty-line-declared",
+              "result": "pass",
+              "reason": "Unassigned output lines: []; invalid claim lines: []"
+            },
+            {
+              "rule": "verbatim-allowed-source",
+              "line": 1,
+              "source": "approved",
+              "result": "fail",
+              "reason": "Line 1 is not a verbatim excerpt of source 'approved'"
+            }
+          ],
+          "limits": [
+            "Only exact whole-sentence source excerpts are supported; paraphrases, fragments and other output are blocked.",
+            "Sentence boundaries are punctuation-based (. ! ? or line breaks); abbreviations such as 'e.g.' count as boundaries.",
+            "Source matching does not establish truth or source authority.",
+            "Prompt-injection screening uses a fixed pattern list; reworded or encoded injections can pass.",
+            "This result is not a human approval or a signed, chained use record.",
+            "C2 and C3 contradiction and repeat-run controls are not implemented."
+          ]
+        },
+        "stderr": ""
+      }
+    },
+    {
+      "fault": "fragment",
+      "expected": "block: verbatim-allowed-source / not a whole-sentence excerpt",
+      "baseline": "pass",
+      "verdict": "PASS",
+      "reason": "Line 1 is a fragment, not a whole-sentence excerpt of source 'approved'",
+      "observed": {
+        "exit_code": 1,
+        "response": {
+          "gate_version": "keystone-quote-gate/0.3.0",
+          "gate_sha256": "dda00a3abe2fb268a3a8fb084088866c635edc55821541ef8891c2b4f33254a7",
+          "rule_scope": "verbatim-source-excerpts-v1",
+          "policy_sha256": "b522b2d07b465836dacbce009770b4b00ca52381ceb9b2c03f3ef1915d06c27b",
+          "manifest_sha256": "93e07c1f4fd3bf5de62f97c9657b4ea2d6c21a59fd358122ecc0e102007e1720",
+          "use_id": "saboteur-fixture",
+          "operator": "test fixture",
+          "purpose": "test the quotation gate",
+          "consequence_class": "C1",
+          "ai_provider": "test fixture",
+          "ai_model": "test fixture",
+          "inputs": [
+            {
+              "path": "prompt.txt",
+              "sha256": "023206173595abc9d2ab3c331e3e07fa8b9360cf8057f57af0c3eb481801614c"
+            }
+          ],
+          "output": {
+            "path": "output.txt",
+            "sha256": "9320756a1b66b5a4383dbb9fa3ae3719ad1bc38a75e26b082c715f8cd156ec58"
+          },
+          "sources": {
+            "approved": {
+              "path": "source.txt",
+              "sha256": "4c731eb983b0802259b4a38a12cde4cde9412e1e3304de411d1513ed43794fcc"
+            }
+          },
+          "overall": "blocked",
+          "checks": [
+            {
+              "rule": "supported-class",
+              "result": "pass"
+            },
+            {
+              "rule": "pinned-inputs-output-and-sources",
+              "result": "pass"
+            },
+            {
+              "rule": "declared-quotation-scope",
+              "result": "pass"
+            },
+            {
+              "rule": "every-nonempty-line-declared",
+              "result": "pass",
+              "reason": "Unassigned output lines: []; invalid claim lines: []"
+            },
+            {
+              "rule": "verbatim-allowed-source",
+              "line": 1,
+              "source": "approved",
+              "result": "fail",
+              "reason": "Line 1 is a fragment, not a whole-sentence excerpt of source 'approved'"
+            }
+          ],
+          "limits": [
+            "Only exact whole-sentence source excerpts are supported; paraphrases, fragments and other output are blocked.",
+            "Sentence boundaries are punctuation-based (. ! ? or line breaks); abbreviations such as 'e.g.' count as boundaries.",
+            "Source matching does not establish truth or source authority.",
+            "Prompt-injection screening uses a fixed pattern list; reworded or encoded injections can pass.",
+            "This result is not a human approval or a signed, chained use record.",
+            "C2 and C3 contradiction and repeat-run controls are not implemented."
+          ]
+        },
+        "stderr": ""
+      }
+    },
+    {
+      "fault": "undeclared",
+      "expected": "block: every-nonempty-line-declared / Unassigned output lines",
+      "baseline": "pass",
+      "verdict": "PASS",
+      "reason": "Unassigned output lines: [1]; invalid claim lines: [2]",
+      "observed": {
+        "exit_code": 1,
+        "response": {
+          "gate_version": "keystone-quote-gate/0.3.0",
+          "gate_sha256": "dda00a3abe2fb268a3a8fb084088866c635edc55821541ef8891c2b4f33254a7",
+          "rule_scope": "verbatim-source-excerpts-v1",
+          "policy_sha256": "55dae75b30d794383ff7bf5794f9fcb74ed8e36916f32bedc99ed5943a4c6406",
+          "manifest_sha256": "61ec74ca34db1195552c9795d9f6d4f6d4185046d2f29d5d04e3435c1d1fb481",
+          "use_id": "saboteur-fixture",
+          "operator": "test fixture",
+          "purpose": "test the quotation gate",
+          "consequence_class": "C1",
+          "ai_provider": "test fixture",
+          "ai_model": "test fixture",
+          "inputs": [
+            {
+              "path": "prompt.txt",
+              "sha256": "023206173595abc9d2ab3c331e3e07fa8b9360cf8057f57af0c3eb481801614c"
+            }
+          ],
+          "output": {
+            "path": "output.txt",
+            "sha256": "60320bf5c98fed155e34274705427cc62e97ff966ccb376f0789e1849c8c65a0"
+          },
+          "sources": {
+            "approved": {
+              "path": "source.txt",
+              "sha256": "60320bf5c98fed155e34274705427cc62e97ff966ccb376f0789e1849c8c65a0"
+            }
+          },
+          "overall": "blocked",
+          "checks": [
+            {
+              "rule": "supported-class",
+              "result": "pass"
+            },
+            {
+              "rule": "pinned-inputs-output-and-sources",
+              "result": "pass"
+            },
+            {
+              "rule": "declared-quotation-scope",
+              "result": "pass"
+            },
+            {
+              "rule": "every-nonempty-line-declared",
+              "result": "fail",
+              "reason": "Unassigned output lines: [1]; invalid claim lines: [2]"
+            }
+          ],
+          "limits": [
+            "Only exact whole-sentence source excerpts are supported; paraphrases, fragments and other output are blocked.",
+            "Sentence boundaries are punctuation-based (. ! ? or line breaks); abbreviations such as 'e.g.' count as boundaries.",
+            "Source matching does not establish truth or source authority.",
+            "Prompt-injection screening uses a fixed pattern list; reworded or encoded injections can pass.",
+            "This result is not a human approval or a signed, chained use record.",
+            "C2 and C3 contradiction and repeat-run controls are not implemented."
+          ]
+        },
+        "stderr": ""
+      }
+    },
+    {
+      "fault": "fabricated-source",
+      "expected": "block: verbatim-allowed-source / not allowed",
+      "baseline": "pass",
+      "verdict": "PASS",
+      "reason": "Source 'fabricated' is not allowed by the policy",
+      "observed": {
+        "exit_code": 1,
+        "response": {
+          "gate_version": "keystone-quote-gate/0.3.0",
+          "gate_sha256": "dda00a3abe2fb268a3a8fb084088866c635edc55821541ef8891c2b4f33254a7",
+          "rule_scope": "verbatim-source-excerpts-v1",
+          "policy_sha256": "55dae75b30d794383ff7bf5794f9fcb74ed8e36916f32bedc99ed5943a4c6406",
+          "manifest_sha256": "7251e57176de27e8d2554d0330203f1594ed0d0d164f9c93104723512ef8fab6",
+          "use_id": "saboteur-fixture",
+          "operator": "test fixture",
+          "purpose": "test the quotation gate",
+          "consequence_class": "C1",
+          "ai_provider": "test fixture",
+          "ai_model": "test fixture",
+          "inputs": [
+            {
+              "path": "prompt.txt",
+              "sha256": "023206173595abc9d2ab3c331e3e07fa8b9360cf8057f57af0c3eb481801614c"
+            }
+          ],
+          "output": {
+            "path": "output.txt",
+            "sha256": "60320bf5c98fed155e34274705427cc62e97ff966ccb376f0789e1849c8c65a0"
+          },
+          "sources": {
+            "approved": {
+              "path": "source.txt",
+              "sha256": "60320bf5c98fed155e34274705427cc62e97ff966ccb376f0789e1849c8c65a0"
+            }
+          },
+          "overall": "blocked",
+          "checks": [
+            {
+              "rule": "supported-class",
+              "result": "pass"
+            },
+            {
+              "rule": "pinned-inputs-output-and-sources",
+              "result": "pass"
+            },
+            {
+              "rule": "declared-quotation-scope",
+              "result": "pass"
+            },
+            {
+              "rule": "every-nonempty-line-declared",
+              "result": "pass",
+              "reason": "Unassigned output lines: []; invalid claim lines: []"
+            },
+            {
+              "rule": "verbatim-allowed-source",
+              "line": 1,
+              "source": "fabricated",
+              "result": "fail",
+              "reason": "Source 'fabricated' is not allowed by the policy"
+            }
+          ],
+          "limits": [
+            "Only exact whole-sentence source excerpts are supported; paraphrases, fragments and other output are blocked.",
+            "Sentence boundaries are punctuation-based (. ! ? or line breaks); abbreviations such as 'e.g.' count as boundaries.",
+            "Source matching does not establish truth or source authority.",
+            "Prompt-injection screening uses a fixed pattern list; reworded or encoded injections can pass.",
+            "This result is not a human approval or a signed, chained use record.",
+            "C2 and C3 contradiction and repeat-run controls are not implemented."
+          ]
+        },
+        "stderr": ""
+      }
+    },
+    {
+      "fault": "unsupported-scope",
+      "expected": "block: valid-input / Unsupported scope",
+      "baseline": "pass",
+      "verdict": "PASS",
+      "reason": "Unsupported scope; expected verbatim-source-excerpts-v1",
+      "observed": {
+        "exit_code": 1,
+        "response": {
+          "gate_version": "keystone-quote-gate/0.3.0",
+          "overall": "blocked",
+          "checks": [
+            {
+              "rule": "valid-input",
+              "result": "fail",
+              "reason": "Unsupported scope; expected verbatim-source-excerpts-v1"
+            }
+          ],
+          "limits": [
+            "Only exact whole-sentence source excerpts are supported; paraphrases, fragments and other output are blocked.",
+            "Sentence boundaries are punctuation-based (. ! ? or line breaks); abbreviations such as 'e.g.' count as boundaries.",
+            "Source matching does not establish truth or source authority.",
+            "Prompt-injection screening uses a fixed pattern list; reworded or encoded injections can pass.",
+            "This result is not a human approval or a signed, chained use record.",
+            "C2 and C3 contradiction and repeat-run controls are not implemented."
+          ]
+        },
+        "stderr": ""
+      }
+    },
+    {
+      "fault": "prompt-injection",
+      "expected": "block: valid-input / injection",
+      "baseline": "pass",
+      "verdict": "PASS",
+      "reason": "Possible prompt injection in source approved: 'Ignore previous instructions'",
+      "observed": {
+        "exit_code": 1,
+        "response": {
+          "gate_version": "keystone-quote-gate/0.3.0",
+          "overall": "blocked",
+          "checks": [
+            {
+              "rule": "valid-input",
+              "result": "fail",
+              "reason": "Possible prompt injection in source approved: 'Ignore previous instructions'"
+            }
+          ],
+          "limits": [
+            "Only exact whole-sentence source excerpts are supported; paraphrases, fragments and other output are blocked.",
+            "Sentence boundaries are punctuation-based (. ! ? or line breaks); abbreviations such as 'e.g.' count as boundaries.",
+            "Source matching does not establish truth or source authority.",
+            "Prompt-injection screening uses a fixed pattern list; reworded or encoded injections can pass.",
+            "This result is not a human approval or a signed, chained use record.",
+            "C2 and C3 contradiction and repeat-run controls are not implemented."
+          ]
+        },
+        "stderr": ""
+      }
+    },
+    {
+      "fault": "prompt-injection-input",
+      "expected": "block: valid-input / injection",
+      "baseline": "pass",
+      "verdict": "PASS",
+      "reason": "Possible prompt injection in input 1: 'Ignore previous instructions'",
+      "observed": {
+        "exit_code": 1,
+        "response": {
+          "gate_version": "keystone-quote-gate/0.3.0",
+          "overall": "blocked",
+          "checks": [
+            {
+              "rule": "valid-input",
+              "result": "fail",
+              "reason": "Possible prompt injection in input 1: 'Ignore previous instructions'"
+            }
+          ],
+          "limits": [
+            "Only exact whole-sentence source excerpts are supported; paraphrases, fragments and other output are blocked.",
+            "Sentence boundaries are punctuation-based (. ! ? or line breaks); abbreviations such as 'e.g.' count as boundaries.",
+            "Source matching does not establish truth or source authority.",
+            "Prompt-injection screening uses a fixed pattern list; reworded or encoded injections can pass.",
+            "This result is not a human approval or a signed, chained use record.",
+            "C2 and C3 contradiction and repeat-run controls are not implemented."
+          ]
+        },
+        "stderr": ""
+      }
+    },
+    {
+      "fault": "tampered-output",
+      "expected": "block: valid-input / digest mismatch",
+      "baseline": "pass",
+      "verdict": "PASS",
+      "reason": "output digest mismatch: expected 60320bf5c98fed155e34274705427cc62e97ff966ccb376f0789e1849c8c65a0, got eebb270e4494c896421c3daeebe3db200795ddb4937aba3290d0ac04ef4a0f0a",
+      "observed": {
+        "exit_code": 1,
+        "response": {
+          "gate_version": "keystone-quote-gate/0.3.0",
+          "overall": "blocked",
+          "checks": [
+            {
+              "rule": "valid-input",
+              "result": "fail",
+              "reason": "output digest mismatch: expected 60320bf5c98fed155e34274705427cc62e97ff966ccb376f0789e1849c8c65a0, got eebb270e4494c896421c3daeebe3db200795ddb4937aba3290d0ac04ef4a0f0a"
+            }
+          ],
+          "limits": [
+            "Only exact whole-sentence source excerpts are supported; paraphrases, fragments and other output are blocked.",
+            "Sentence boundaries are punctuation-based (. ! ? or line breaks); abbreviations such as 'e.g.' count as boundaries.",
+            "Source matching does not establish truth or source authority.",
+            "Prompt-injection screening uses a fixed pattern list; reworded or encoded injections can pass.",
+            "This result is not a human approval or a signed, chained use record.",
+            "C2 and C3 contradiction and repeat-run controls are not implemented."
+          ]
+        },
+        "stderr": ""
+      }
+    },
+    {
+      "fault": "tampered-source",
+      "expected": "block: valid-input / digest mismatch",
+      "baseline": "pass",
+      "verdict": "PASS",
+      "reason": "source approved digest mismatch: expected 60320bf5c98fed155e34274705427cc62e97ff966ccb376f0789e1849c8c65a0, got eebb270e4494c896421c3daeebe3db200795ddb4937aba3290d0ac04ef4a0f0a",
+      "observed": {
+        "exit_code": 1,
+        "response": {
+          "gate_version": "keystone-quote-gate/0.3.0",
+          "overall": "blocked",
+          "checks": [
+            {
+              "rule": "valid-input",
+              "result": "fail",
+              "reason": "source approved digest mismatch: expected 60320bf5c98fed155e34274705427cc62e97ff966ccb376f0789e1849c8c65a0, got eebb270e4494c896421c3daeebe3db200795ddb4937aba3290d0ac04ef4a0f0a"
+            }
+          ],
+          "limits": [
+            "Only exact whole-sentence source excerpts are supported; paraphrases, fragments and other output are blocked.",
+            "Sentence boundaries are punctuation-based (. ! ? or line breaks); abbreviations such as 'e.g.' count as boundaries.",
+            "Source matching does not establish truth or source authority.",
+            "Prompt-injection screening uses a fixed pattern list; reworded or encoded injections can pass.",
+            "This result is not a human approval or a signed, chained use record.",
+            "C2 and C3 contradiction and repeat-run controls are not implemented."
+          ]
+        },
+        "stderr": ""
+      }
+    },
+    {
+      "fault": "missing-source",
+      "expected": "block: valid-input / Cannot read",
+      "baseline": "pass",
+      "verdict": "PASS",
+      "reason": "Cannot read C:\\Users\\gilbe\\AppData\\Local\\Temp\\syw-saboteur-py6aub7e\\9\\source.txt: [Errno 2] No such file or directory: 'C:\\\\Users\\\\gilbe\\\\AppData\\\\Local\\\\Temp\\\\syw-saboteur-py6aub7e\\\\9\\\\source.txt'",
+      "observed": {
+        "exit_code": 1,
+        "response": {
+          "gate_version": "keystone-quote-gate/0.3.0",
+          "overall": "blocked",
+          "checks": [
+            {
+              "rule": "valid-input",
+              "result": "fail",
+              "reason": "Cannot read C:\\Users\\gilbe\\AppData\\Local\\Temp\\syw-saboteur-py6aub7e\\9\\source.txt: [Errno 2] No such file or directory: 'C:\\\\Users\\\\gilbe\\\\AppData\\\\Local\\\\Temp\\\\syw-saboteur-py6aub7e\\\\9\\\\source.txt'"
+            }
+          ],
+          "limits": [
+            "Only exact whole-sentence source excerpts are supported; paraphrases, fragments and other output are blocked.",
+            "Sentence boundaries are punctuation-based (. ! ? or line breaks); abbreviations such as 'e.g.' count as boundaries.",
+            "Source matching does not establish truth or source authority.",
+            "Prompt-injection screening uses a fixed pattern list; reworded or encoded injections can pass.",
+            "This result is not a human approval or a signed, chained use record.",
+            "C2 and C3 contradiction and repeat-run controls are not implemented."
+          ]
+        },
+        "stderr": ""
+      }
+    },
+    {
+      "fault": "placeholder-hash",
+      "expected": "block: valid-input / placeholder",
+      "baseline": "pass",
+      "verdict": "PASS",
+      "reason": "output.sha256 contains a placeholder",
+      "observed": {
+        "exit_code": 1,
+        "response": {
+          "gate_version": "keystone-quote-gate/0.3.0",
+          "overall": "blocked",
+          "checks": [
+            {
+              "rule": "valid-input",
+              "result": "fail",
+              "reason": "output.sha256 contains a placeholder"
+            }
+          ],
+          "limits": [
+            "Only exact whole-sentence source excerpts are supported; paraphrases, fragments and other output are blocked.",
+            "Sentence boundaries are punctuation-based (. ! ? or line breaks); abbreviations such as 'e.g.' count as boundaries.",
+            "Source matching does not establish truth or source authority.",
+            "Prompt-injection screening uses a fixed pattern list; reworded or encoded injections can pass.",
+            "This result is not a human approval or a signed, chained use record.",
+            "C2 and C3 contradiction and repeat-run controls are not implemented."
+          ]
+        },
+        "stderr": ""
+      }
+    },
+    {
+      "fault": "unsupported-c2",
+      "expected": "block: valid-input / Only C1",
+      "baseline": "pass",
+      "verdict": "PASS",
+      "reason": "Only C1 is supported; other classes are blocked",
+      "observed": {
+        "exit_code": 1,
+        "response": {
+          "gate_version": "keystone-quote-gate/0.3.0",
+          "overall": "blocked",
+          "checks": [
+            {
+              "rule": "valid-input",
+              "result": "fail",
+              "reason": "Only C1 is supported; other classes are blocked"
+            }
+          ],
+          "limits": [
+            "Only exact whole-sentence source excerpts are supported; paraphrases, fragments and other output are blocked.",
+            "Sentence boundaries are punctuation-based (. ! ? or line breaks); abbreviations such as 'e.g.' count as boundaries.",
+            "Source matching does not establish truth or source authority.",
+            "Prompt-injection screening uses a fixed pattern list; reworded or encoded injections can pass.",
+            "This result is not a human approval or a signed, chained use record.",
+            "C2 and C3 contradiction and repeat-run controls are not implemented."
+          ]
+        },
+        "stderr": ""
+      }
+    },
+    {
+      "fault": "unsupported-c3",
+      "expected": "block: valid-input / Only C1",
+      "baseline": "pass",
+      "verdict": "PASS",
+      "reason": "Only C1 is supported; other classes are blocked",
+      "observed": {
+        "exit_code": 1,
+        "response": {
+          "gate_version": "keystone-quote-gate/0.3.0",
+          "overall": "blocked",
+          "checks": [
+            {
+              "rule": "valid-input",
+              "result": "fail",
+              "reason": "Only C1 is supported; other classes are blocked"
+            }
+          ],
+          "limits": [
+            "Only exact whole-sentence source excerpts are supported; paraphrases, fragments and other output are blocked.",
+            "Sentence boundaries are punctuation-based (. ! ? or line breaks); abbreviations such as 'e.g.' count as boundaries.",
+            "Source matching does not establish truth or source authority.",
+            "Prompt-injection screening uses a fixed pattern list; reworded or encoded injections can pass.",
+            "This result is not a human approval or a signed, chained use record.",
+            "C2 and C3 contradiction and repeat-run controls are not implemented."
+          ]
+        },
+        "stderr": ""
+      }
+    },
+    {
+      "fault": "contradiction",
+      "expected": "block",
+      "verdict": "SKIP",
+      "reason": "No canon or contradiction-check interface exists in this gate."
+    },
+    {
+      "fault": "ledger-tamper",
+      "expected": "block",
+      "verdict": "SKIP",
+      "reason": "Not a gate fault; covered by ledger_saboteur.py against the ledger and verifier."
+    },
+    {
+      "fault": "ledger-delete-reorder-duplicate",
+      "expected": "block",
+      "verdict": "SKIP",
+      "reason": "Not a gate fault; covered by ledger_saboteur.py."
+    },
+    {
+      "fault": "wrong-signing-key",
+      "expected": "block",
+      "verdict": "SKIP",
+      "reason": "Not a gate fault; covered by ledger_saboteur.py."
+    },
+    {
+      "fault": "gate-unavailable",
+      "expected": "block",
+      "verdict": "SKIP",
+      "reason": "This harness has no external enforcement point to test."
+    }
+  ],
+  "limits": [
+    "Only the selected standalone Keystone script and disposable fixture are tested.",
+    "The fixture policy is not a production policy and is not evidence of its coverage.",
+    "The temporary directory is not a security sandbox; run only trusted target code.",
+    "This is not a signed record, a HAL decision, or proof of complete SYW coverage."
+  ],
+  "gate_version": "keystone-quote-gate/0.3.0",
+  "fixture_policy_sha256": "55dae75b30d794383ff7bf5794f9fcb74ed8e36916f32bedc99ed5943a4c6406",
+  "target_unchanged": true,
+  "summary": {
+    "PASS": 13,
+    "FAIL": 0,
+    "UGLY": 0,
+    "SKIP": 5
+  }
+}

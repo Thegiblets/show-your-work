@@ -1,0 +1,78 @@
+{
+  "gate_version": "keystone-quote-gate/0.3.0",
+  "gate_sha256": "dda00a3abe2fb268a3a8fb084088866c635edc55821541ef8891c2b4f33254a7",
+  "rule_scope": "verbatim-source-excerpts-v1",
+  "policy_sha256": "4229f6e07622dd56edb77b92cab60dc87154d061f9c67391a326b0bceb942bef",
+  "manifest_sha256": "28c1aa2ae54415ad1ac4dd9cacae9908ace0f2cab69d1e7fe4ee8ea8f87e2aab",
+  "use_id": "syw-quotation-demo-001",
+  "operator": "manual demonstration",
+  "purpose": "Demonstrate exact-source checks on excerpts from the SYW README",
+  "consequence_class": "C1",
+  "ai_provider": "not applicable: manually prepared demonstration",
+  "ai_model": "not applicable: manually prepared demonstration",
+  "inputs": [
+    {
+      "path": "source-README-v0.1.md",
+      "sha256": "5c7d8e6d5a757498d4b8a4be76952fb01239a6646977611b064115e5ab331eef"
+    }
+  ],
+  "output": {
+    "path": "syw-excerpts.txt",
+    "sha256": "b6b1383a53f370d28d4ebe3eacbc57fd4ef3533775c7bf8b968f87b573ada3ab"
+  },
+  "sources": {
+    "syw-readme": {
+      "path": "source-README-v0.1.md",
+      "sha256": "5c7d8e6d5a757498d4b8a4be76952fb01239a6646977611b064115e5ab331eef"
+    }
+  },
+  "overall": "pass",
+  "checks": [
+    {
+      "rule": "supported-class",
+      "result": "pass"
+    },
+    {
+      "rule": "pinned-inputs-output-and-sources",
+      "result": "pass"
+    },
+    {
+      "rule": "declared-quotation-scope",
+      "result": "pass"
+    },
+    {
+      "rule": "every-nonempty-line-declared",
+      "result": "pass",
+      "reason": "Unassigned output lines: []; invalid claim lines: []"
+    },
+    {
+      "rule": "verbatim-allowed-source",
+      "line": 1,
+      "source": "syw-readme",
+      "result": "pass",
+      "reason": "Line 1 matches allowed source 'syw-readme'"
+    },
+    {
+      "rule": "verbatim-allowed-source",
+      "line": 2,
+      "source": "syw-readme",
+      "result": "pass",
+      "reason": "Line 2 matches allowed source 'syw-readme'"
+    },
+    {
+      "rule": "verbatim-allowed-source",
+      "line": 3,
+      "source": "syw-readme",
+      "result": "pass",
+      "reason": "Line 3 matches allowed source 'syw-readme'"
+    }
+  ],
+  "limits": [
+    "Only exact whole-sentence source excerpts are supported; paraphrases, fragments and other output are blocked.",
+    "Sentence boundaries are punctuation-based (. ! ? or line breaks); abbreviations such as 'e.g.' count as boundaries.",
+    "Source matching does not establish truth or source authority.",
+    "Prompt-injection screening uses a fixed pattern list; reworded or encoded injections can pass.",
+    "This result is not a human approval or a signed, chained use record.",
+    "C2 and C3 contradiction and repeat-run controls are not implemented."
+  ]
+}

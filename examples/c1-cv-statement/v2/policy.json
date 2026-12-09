@@ -1,0 +1,6 @@
+{
+  "scope": "verbatim-source-excerpts-v1",
+  "sources": {
+    "syw-v0.1.0-section2": {"path": "source-section2.txt", "sha256": "89412bddd7a085bc27fcedd465d12dbfb3dec0cd01b8cdae8479a647da9bfb57"}
+  }
+}

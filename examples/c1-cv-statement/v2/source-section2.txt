@@ -1,0 +1,37 @@
+## 2. Why SYW exists
+
+**The problem I gave up on:** making AI itself accountable or coherent, or making its reasoning verifiable. That's the model vendors' problem and an open research question. A solo builder can't solve it and doesn't need to.
+
+**The problem I took on:** making the *use* of AI traceable, contained and signed off, so that when it fails, the failure is survivable and documented.
+
+**The model behind it:** fire door inspection and UK safe systems of work.
+
+| Fire door | AI under SYW |
+|---|---|
+| Fires will happen | Models will hallucinate, drift and contradict themselves |
+| The door holds the fire for its rated time | The gate stops bad output reaching a consequence |
+| The door is inspected | The containment is deliberately attacked and tested |
+| Defects are logged with evidence | Every use, block and test is signed and recorded |
+| The Responsible Person acts on the report | A named human authorises, and is accountable |
+
+### A safe system of work
+
+In UK health and safety terms, SYW is a **safe system of work**. On site, that's your **RAMS**:
+
+| RAMS | SYW |
+|---|---|
+| **Risk assessment:** what could go wrong, and how bad | Grade by consequence: cosmetic / material / significant / safety-critical (C0–C3) |
+| **Method statement:** how the job is done safely | Contain → Test → Record → Verify → Decide |
+| **Permit to work:** a named person signs it off | HAL sign-off |
+| **Records:** kept in case anything's questioned later | Signed ledger + canon-verify |
+
+So SYW in plain terms:
+
+> **A safe system of work for using AI.**
+
+Every tradesperson, facilities manager and H&S officer will recognise that straight away, and so will anyone working in AI assurance. It also comes from my own background: carpenter, caretaker, fire door inspector, and now applying the same discipline to AI.
+
+SYW wasn't designed from scratch. It names and organises things that already existed in the Forge Stack and Canon (see [section 15](#15-what-syw-is-built-from)).
+
+---
+

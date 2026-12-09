@@ -1,0 +1,60 @@
+{
+  "use_id": "syw-use-2026-11-29-0001",
+  "purpose": "Draft a two-sentence CV personal statement using only facts from SHOW_YOUR_WORKING.md section 2",
+  "input_hashes": [
+    {
+      "name": "prompt.txt",
+      "sha256": "9d7a60ba219db388659d2d181da1b11860a8629e3c408d8088051d30676e3d08"
+    },
+    {
+      "name": "source-SHOW_YOUR_WORKING-v0.1.0.md",
+      "sha256": "e71ed069a5ae6b3f80dc4e0e807423e5c9b40fa66dd36c6dfc98e7cf20253516"
+    }
+  ],
+  "source_refs": [
+    "giblets-forge/practice/show-your-working-v1#2"
+  ],
+  "output_hash": "3942e60a076fdc12afe8bd2b2794b08048af03f4c19eab91ef5320d3533d8459",
+  "gate_version": "keystone-quote-gate/0.3.0 sha256:dda00a3abe2fb268a3a8fb084088866c635edc55821541ef8891c2b4f33254a7",
+  "gate_result": {
+    "overall": "blocked",
+    "rules": [
+      {
+        "rule": "supported-class",
+        "result": "pass"
+      },
+      {
+        "rule": "pinned-inputs-output-and-sources",
+        "result": "pass"
+      },
+      {
+        "rule": "declared-quotation-scope",
+        "result": "pass"
+      },
+      {
+        "rule": "every-nonempty-line-declared",
+        "result": "pass"
+      },
+      {
+        "rule": "verbatim-allowed-source",
+        "result": "fail",
+        "line": 1
+      }
+    ],
+    "result_file": "examples/c1-cv-statement/gate-result.json",
+    "result_sha256": "84ac572ad4c89c6b4d52aae6c6f0e57fdb7e34442e71cdc5849a3fa1c1cb1a44"
+  },
+  "decision_reason": "Gate blocked (not a verbatim excerpt). Claims 5 and 7 outside declared scope (section 2). 'Former' unsupported. Gate run retroactively after output was produced.",
+  "hal_seal_ref": "examples/c1-cv-statement/hal-seal.json sha256:06b99d11f4dc37b2e631816a7c7452103cd4e733d2ff5ea011239f0fa5ede1b3",
+  "corrects": null,
+  "consequence_class": "C1",
+  "ai_provider": "anthropic",
+  "ai_model": "claude-opus-5-5",
+  "operator": "James Gilbert",
+  "saboteur_run_ref": "tools/the_saboteur/examples/keystone-report.json sha256:d7d0124c09e97b3cfab0e8a24ce5453f91c9535bec537dbd2d87a16275a371c4",
+  "decision": "returned",
+  "authoriser": "HAL demo seal (not a verified human); James Gilbert to confirm in a later row",
+  "separation": "none",
+  "repeat_run_hash": null,
+  "recorded_at": "2026-11-29T12:45:00Z"
+}

@@ -1,0 +1,65 @@
+{
+  "use_id": "syw-use-2026-11-29-0002",
+  "purpose": "Corrected CV personal statement using only SHOW_YOUR_WORKING.md v0.1.0 section 2",
+  "input_hashes": [
+    {
+      "name": "prompt.txt",
+      "sha256": "9b15accc2b74bace0336c252dbd93bf521b8089794be8aa53f1de6a49f34e2b0"
+    },
+    {
+      "name": "source-section2.txt",
+      "sha256": "89412bddd7a085bc27fcedd465d12dbfb3dec0cd01b8cdae8479a647da9bfb57"
+    }
+  ],
+  "source_refs": [
+    "giblets-forge/practice/show-your-working-v1#2"
+  ],
+  "output_hash": "85a7c42354e7ff12a5eb99aa474600eec2d39c17bb140de17f9a12a105a97c40",
+  "gate_version": "keystone-quote-gate/0.3.0 sha256:dda00a3abe2fb268a3a8fb084088866c635edc55821541ef8891c2b4f33254a7",
+  "gate_result": {
+    "overall": "blocked",
+    "rules": [
+      {
+        "rule": "supported-class",
+        "result": "pass"
+      },
+      {
+        "rule": "pinned-inputs-output-and-sources",
+        "result": "pass"
+      },
+      {
+        "rule": "declared-quotation-scope",
+        "result": "pass"
+      },
+      {
+        "rule": "every-nonempty-line-declared",
+        "result": "pass"
+      },
+      {
+        "rule": "verbatim-allowed-source",
+        "result": "fail",
+        "line": 1
+      },
+      {
+        "rule": "verbatim-allowed-source",
+        "result": "fail",
+        "line": 2
+      }
+    ],
+    "result_file": "examples/c1-cv-statement/v2/gate-result.json",
+    "result_sha256": "04805744096a81159d195206af33c8b0d095be22439f383b962d79eb785cbf37"
+  },
+  "decision_reason": "Claims in scope, but paraphrased: Keystone 0.3.0 only passes verbatim whole-sentence excerpts, so this output cannot be gated yet.",
+  "hal_seal_ref": "examples/c1-cv-statement/v2/hal-seal.json sha256:2e7786fe126d024fc47ed64ae58d70e4547dcf212a2cffd0578afe0cc7c55ca5",
+  "corrects": "syw-use-2026-11-29-0001",
+  "consequence_class": "C1",
+  "ai_provider": "anthropic",
+  "ai_model": "claude-opus-5-5",
+  "operator": "James Gilbert",
+  "saboteur_run_ref": "tools/the_saboteur/examples/keystone-report.json sha256:d7d0124c09e97b3cfab0e8a24ce5453f91c9535bec537dbd2d87a16275a371c4",
+  "decision": "returned",
+  "authoriser": "HAL demo seal (not a verified human); James Gilbert to confirm in a later row",
+  "separation": "none",
+  "repeat_run_hash": null,
+  "recorded_at": "2026-11-29T12:45:00Z"
+}

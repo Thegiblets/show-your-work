@@ -1,0 +1,3 @@
+Write a two-sentence CV personal statement for James Gilbert.
+Use ONLY facts stated in the attached source (SHOW_YOUR_WORKING.md, section 2).
+Do not add years of experience, employers, qualifications or achievements that are not in the source.

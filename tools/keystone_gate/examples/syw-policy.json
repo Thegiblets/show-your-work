@@ -1,0 +1,9 @@
+{
+  "scope": "verbatim-source-excerpts-v1",
+  "sources": {
+    "syw-readme": {
+      "path": "source-README-v0.1.md",
+      "sha256": "5c7d8e6d5a757498d4b8a4be76952fb01239a6646977611b064115e5ab331eef"
+    }
+  }
+}
